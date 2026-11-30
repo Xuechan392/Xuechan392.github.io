@@ -31,6 +31,8 @@ main { min-width: 0; }
 .profile { display: grid; grid-template-columns: minmax(0, 1fr) 172px; gap: 34px; align-items: start; margin-bottom: 34px; }
 .profile h1 { margin-bottom: 0.2em; }
 .name-cn { font-size: 1.16rem; font-weight: normal; margin-left: 0.5em; white-space: nowrap; }
+.name-pronunciation { display: flex; flex-wrap: wrap; gap: 0.15em 1em; font-size: 0.94rem; color: #555; margin: 0.35em 0 0.9em; }
+.ipa { font-family: "Arial", "Helvetica Neue", "DejaVu Sans", sans-serif; white-space: nowrap; }
 .portrait { display: block; width: 172px; height: 215px; object-fit: cover; object-position: center 28%; }
 .affiliation { margin-bottom: 1em; color: #555; }
 .profile-links { margin-top: 1em; margin-bottom: 0; }
